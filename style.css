@@ -1,0 +1,7 @@
+.card{
+  width:150px;
+  height:150px;
+  border:1px solid #ea1f1f;
+  text-align:center;
+  cursor:pointer;
+}
